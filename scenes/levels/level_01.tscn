@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bndime1fe6ars" path="res://scenes/levels/level_02.tscn" id="4_qgxqk"]
 [ext_resource type="PackedScene" uid="uid://cbl8p3qld07u2" path="res://scenes/enemies/slime_01.tscn" id="5_j60wy"]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nr3cb"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_50wog"]
 texture = ExtResource("1_4lj41")
 0:0/0 = 0
 1:0/0 = 0
@@ -71,9 +71,9 @@ texture = ExtResource("1_4lj41")
 6:5/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_j60wy"]
-sources/0 = SubResource("TileSetAtlasSource_nr3cb")
+sources/0 = SubResource("TileSetAtlasSource_50wog")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j60wy"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1ey3t"]
 texture = ExtResource("1_4lj41")
 0:0/0 = 0
 1:0/0 = 0
@@ -135,9 +135,9 @@ texture = ExtResource("1_4lj41")
 5:7/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_mofoo"]
-sources/0 = SubResource("TileSetAtlasSource_j60wy")
+sources/0 = SubResource("TileSetAtlasSource_1ey3t")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qgxqk"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t0hvh"]
 texture = ExtResource("1_4lj41")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 8, -2.0129, 8, -0.78148, -1.87082, 2.24971, -8)
@@ -251,7 +251,7 @@ texture = ExtResource("1_4lj41")
 [sub_resource type="TileSet" id="TileSet_t0ybu"]
 physics_layer_0/collision_layer = 2
 physics_layer_0/collision_mask = 13
-sources/0 = SubResource("TileSetAtlasSource_qgxqk")
+sources/0 = SubResource("TileSetAtlasSource_t0hvh")
 
 [node name="Level01" type="Node2D"]
 

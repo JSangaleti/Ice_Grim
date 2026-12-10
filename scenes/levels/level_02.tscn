@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dejvyvmxivtf8" path="res://scenes/objects/spike/dynamic_spike.tscn" id="6_a3l5x"]
 [ext_resource type="PackedScene" uid="uid://tytrv6c0le7u" path="res://scenes/objects/spike/static_spike.tscn" id="7_keemd"]
 [ext_resource type="PackedScene" uid="uid://66v6nukhlaa" path="res://scenes/objects/door.tscn" id="8_ppbiy"]
-[ext_resource type="PackedScene" uid="uid://dsemg8xsfqvm5" path="res://scenes/ui/fim_jogo.tscn" id="9_c6rld"]
+[ext_resource type="PackedScene" uid="uid://ck31d0hfiprrc" path="res://scenes/levels/level_03.tscn" id="9_c6rld"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m5641"]
 texture = ExtResource("1_pmlnk")
