@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cd4bvpc2fhxx3" path="res://scenes/objects/key.tscn" id="3_r8ojw"]
 [ext_resource type="PackedScene" uid="uid://bmkxb5hm6l0hs" path="res://scenes/objects/fake_door.tscn" id="4_1jnh5"]
 [ext_resource type="PackedScene" uid="uid://66v6nukhlaa" path="res://scenes/objects/door.tscn" id="5_jgt0v"]
-[ext_resource type="PackedScene" uid="uid://dsemg8xsfqvm5" path="res://scenes/ui/fim_jogo.tscn" id="6_hvqp8"]
+[ext_resource type="PackedScene" uid="uid://bnxcj2q51y8q5" path="res://scenes/levels/level_04.tscn" id="6_r8ojw"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r8ojw"]
 texture = ExtResource("1_o4mod")
@@ -280,4 +280,4 @@ position = Vector2(2288, 830)
 
 [node name="Door" parent="." instance=ExtResource("5_jgt0v")]
 position = Vector2(2433, 830)
-proxima_fase = ExtResource("6_hvqp8")
+proxima_fase = ExtResource("6_r8ojw")
