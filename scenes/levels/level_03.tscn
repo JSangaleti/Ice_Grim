@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://66v6nukhlaa" path="res://scenes/objects/door.tscn" id="5_jgt0v"]
 [ext_resource type="PackedScene" uid="uid://dsemg8xsfqvm5" path="res://scenes/ui/fim_jogo.tscn" id="6_hvqp8"]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ps4tf"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r8ojw"]
 texture = ExtResource("1_o4mod")
 0:0/0 = 0
 1:0/0 = 0
@@ -71,9 +71,9 @@ texture = ExtResource("1_o4mod")
 6:5/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_lcxk4"]
-sources/0 = SubResource("TileSetAtlasSource_ps4tf")
+sources/0 = SubResource("TileSetAtlasSource_r8ojw")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r8ojw"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1jnh5"]
 texture = ExtResource("1_o4mod")
 0:0/0 = 0
 1:0/0 = 0
@@ -135,7 +135,7 @@ texture = ExtResource("1_o4mod")
 5:7/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_1jnh5"]
-sources/0 = SubResource("TileSetAtlasSource_r8ojw")
+sources/0 = SubResource("TileSetAtlasSource_1jnh5")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jgt0v"]
 texture = ExtResource("1_o4mod")
