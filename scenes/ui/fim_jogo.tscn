@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3 uid="uid://dsemg8xsfqvm5"]
+
+[ext_resource type="Script" uid="uid://rd4xarleydu" path="res://scripts/ui/fim_jogo.gd" id="1_bbx7a"]
+
+[node name="FimJogo" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_bbx7a")
+
+[node name="Fundo" type="TextureRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Sombra" type="ColorRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Centro" type="CenterContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Painel" type="PanelContainer" parent="Centro"]
+layout_mode = 2
+
+[node name="Margem" type="MarginContainer" parent="Centro/Painel"]
+layout_mode = 2
+
+[node name="Conteudo" type="VBoxContainer" parent="Centro/Painel/Margem"]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Erro" type="Label" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Mensagem" type="Label" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Resumo" type="Label" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="JogarNovamente" type="Button" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="MenuInicial" type="Button" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Sair" type="Button" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Ice Grim"
-run/main_scene="uid://bkocyc1dbuadj"
+run/main_scene="uid://sb0llbartt5y"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 config/icon="uid://cwgxswutgabgy"
 
@@ -19,11 +19,13 @@ config/icon="uid://cwgxswutgabgy"
 
 AudioManager="*res://scripts/audio/audio_manager.gd"
 GerenciadorPartida="*res://scripts/game/gerenciador_partida.gd"
+Configuracoes="*res://scripts/ui/configuracoes.gd"
 
 [display]
 
 window/size/viewport_width=1280
 window/size/viewport_height=720
+window/stretch/mode="canvas_items"
 
 [input]
 
