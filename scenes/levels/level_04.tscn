@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cd4bvpc2fhxx3" path="res://scenes/objects/key.tscn" id="4_a0uur"]
 [ext_resource type="PackedScene" uid="uid://d3qkl65pys40g" path="res://scenes/objects/fake_key.tscn" id="5_yy4na"]
 [ext_resource type="PackedScene" uid="uid://66v6nukhlaa" path="res://scenes/objects/door.tscn" id="6_07dqf"]
-[ext_resource type="PackedScene" uid="uid://dsemg8xsfqvm5" path="res://scenes/ui/fim_jogo.tscn" id="7_76vq8"]
+[ext_resource type="PackedScene" uid="uid://dq8ml2qwkj1n6" path="res://scenes/levels/level_05.tscn" id="7_a0uur"]
 [ext_resource type="PackedScene" uid="uid://cdjsd0v5ksuql" path="res://scenes/enemies/slime_02.tscn" id="8_tdc43"]
 [ext_resource type="PackedScene" uid="uid://cbl8p3qld07u2" path="res://scenes/enemies/slime_01.tscn" id="9_03g8n"]
 
@@ -290,10 +290,6 @@ rotation = 6.26293
 position = Vector2(226, -72)
 rotation = 6.26293
 
-[node name="EspinhoPegadinha18" parent="." instance=ExtResource("3_wu80y")]
-position = Vector2(-122, 153)
-rotation = 6.26293
-
 [node name="EspinhoPegadinha19" parent="." instance=ExtResource("3_wu80y")]
 position = Vector2(383, 215)
 rotation = 6.26293
@@ -342,10 +338,6 @@ rotation = 5.75067
 position = Vector2(1135, -246)
 rotation = 6.30439
 
-[node name="EspinhoPegadinha13" parent="." instance=ExtResource("3_wu80y")]
-position = Vector2(1346, -151)
-rotation = 6.30439
-
 [node name="EspinhoPegadinha14" parent="." instance=ExtResource("3_wu80y")]
 position = Vector2(1602, -137)
 rotation = 6.30439
@@ -379,7 +371,7 @@ position = Vector2(1412, 502)
 [node name="Door" parent="." instance=ExtResource("6_07dqf")]
 position = Vector2(1502, 318)
 id_chave = &"chave2"
-proxima_fase = ExtResource("7_76vq8")
+proxima_fase = ExtResource("7_a0uur")
 
 [node name="Enemy04" parent="." instance=ExtResource("8_tdc43")]
 position = Vector2(-82, 527)
