@@ -1,0 +1,88 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8pcug82gwgc4"]
+
+[ext_resource type="Script" uid="uid://q74cwnrvdu54" path="res://scripts/ui/opcoes.gd" id="1_0x4op"]
+
+[node name="Opcoes" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_0x4op")
+
+[node name="Fundo" type="TextureRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Sombra" type="ColorRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Centro" type="CenterContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Painel" type="PanelContainer" parent="Centro"]
+layout_mode = 2
+
+[node name="Margem" type="MarginContainer" parent="Centro/Painel"]
+layout_mode = 2
+
+[node name="Conteudo" type="VBoxContainer" parent="Centro/Painel/Margem"]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Erro" type="Label" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Geral" type="HBoxContainer" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Nome" type="Label" parent="Centro/Painel/Margem/Conteudo/Geral"]
+layout_mode = 2
+
+[node name="Slider" type="HSlider" parent="Centro/Painel/Margem/Conteudo/Geral"]
+layout_mode = 2
+
+[node name="Valor" type="Label" parent="Centro/Painel/Margem/Conteudo/Geral"]
+layout_mode = 2
+
+[node name="Musica" type="HBoxContainer" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Nome" type="Label" parent="Centro/Painel/Margem/Conteudo/Musica"]
+layout_mode = 2
+
+[node name="Slider" type="HSlider" parent="Centro/Painel/Margem/Conteudo/Musica"]
+layout_mode = 2
+
+[node name="Valor" type="Label" parent="Centro/Painel/Margem/Conteudo/Musica"]
+layout_mode = 2
+
+[node name="Efeitos" type="HBoxContainer" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Nome" type="Label" parent="Centro/Painel/Margem/Conteudo/Efeitos"]
+layout_mode = 2
+
+[node name="Slider" type="HSlider" parent="Centro/Painel/Margem/Conteudo/Efeitos"]
+layout_mode = 2
+
+[node name="Valor" type="Label" parent="Centro/Painel/Margem/Conteudo/Efeitos"]
+layout_mode = 2
+
+[node name="MusicaAtiva" type="CheckButton" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="EfeitosAtivos" type="CheckButton" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Creditos" type="Button" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Restaurar" type="Button" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Voltar" type="Button" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2

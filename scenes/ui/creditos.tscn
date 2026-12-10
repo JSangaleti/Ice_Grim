@@ -1,0 +1,46 @@
+[gd_scene load_steps=2 format=3 uid="uid://b11rlvj3fk6y7"]
+
+[ext_resource type="Script" uid="uid://c634p4enbqkfl" path="res://scripts/ui/creditos.gd" id="1_pgrl5"]
+
+[node name="Creditos" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_pgrl5")
+
+[node name="Fundo" type="TextureRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Sombra" type="ColorRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Centro" type="CenterContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Painel" type="PanelContainer" parent="Centro"]
+layout_mode = 2
+
+[node name="Margem" type="MarginContainer" parent="Centro/Painel"]
+layout_mode = 2
+
+[node name="Conteudo" type="VBoxContainer" parent="Centro/Painel/Margem"]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Erro" type="Label" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Rolagem" type="ScrollContainer" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2
+
+[node name="Texto" type="Label" parent="Centro/Painel/Margem/Conteudo/Rolagem"]
+layout_mode = 2
+
+[node name="Voltar" type="Button" parent="Centro/Painel/Margem/Conteudo"]
+layout_mode = 2

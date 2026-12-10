@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=4 uid="uid://bndime1fe6ars"]
+[gd_scene load_steps=16 format=4 uid="uid://bndime1fe6ars"]
 
 [ext_resource type="Texture2D" uid="uid://bp8lxotot7ehd" path="res://assets/sprites/plataformas-sheet.png" id="1_pmlnk"]
 [ext_resource type="PackedScene" uid="uid://c6o2wcg5culxe" path="res://scenes/player/player.tscn" id="2_cgbdd"]
@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dejvyvmxivtf8" path="res://scenes/objects/spike/dynamic_spike.tscn" id="6_a3l5x"]
 [ext_resource type="PackedScene" uid="uid://tytrv6c0le7u" path="res://scenes/objects/spike/static_spike.tscn" id="7_keemd"]
 [ext_resource type="PackedScene" uid="uid://66v6nukhlaa" path="res://scenes/objects/door.tscn" id="8_ppbiy"]
+[ext_resource type="PackedScene" uid="uid://dsemg8xsfqvm5" path="res://scenes/ui/fim_jogo.tscn" id="9_c6rld"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m5641"]
 texture = ExtResource("1_pmlnk")
@@ -308,3 +309,4 @@ position = Vector2(768, 424)
 
 [node name="Door" parent="." instance=ExtResource("8_ppbiy")]
 position = Vector2(1120, 432)
+proxima_fase = ExtResource("9_c6rld")
