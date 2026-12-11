@@ -123,11 +123,11 @@ func iniciar_partida() -> void:
 	if not trocar_tela(PRIMEIRA_FASE):
 		return
 
-	GerenciadorPartida.concluir_fase()
-	GerenciadorPartida.tentativas = 1
+	GerenciadorPartida.iniciar_partida()
 
 	AudioManager.stop_music()
 	AudioManager.stop_all_sfx()
+
 	AudioManager.play_music(
 		preload("res://assets/music/musica2.mp3")
 	)
