@@ -13,7 +13,7 @@ func _ready() -> void:
 	var minutos := floori(float(segundos) / 60.0)
 
 	(conteudo.get_node("Resumo") as Label).text = (
-		"Tentativas na partida: %d\nTempo na última fase: %02d:%02d"
+		"Tentativas na partida: %d\nTempo total da partida: %02d:%02d"
 		% [GerenciadorPartida.tentativas, minutos, segundos % 60]
 	)
 

@@ -23,40 +23,76 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if not _em_andamento:
 		return
+
 	if not is_instance_valid(_fase):
 		_em_andamento = false
 		fase_pronta = false
 		return
+
 	tempo_decorrido += delta
+
 	var segundos := int(tempo_decorrido)
+
 	if segundos != _ultimo_segundo:
 		_ultimo_segundo = segundos
 		tempo_alterado.emit(segundos)
 
 
+func iniciar_partida() -> void:
+	_em_andamento = false
+	_reinicio_pendente = false
+	_fase = null
+	_chaves_pendentes.clear()
+
+	tentativas = 1
+	tempo_decorrido = 0.0
+	_ultimo_segundo = 0
+	chaves_totais = 0
+	chaves_restantes = 0
+	fase_pronta = false
+
+	dados_alterados.emit()
+	tempo_alterado.emit(0)
+
+
 func iniciar_fase(fase: Node) -> void:
 	if not is_instance_valid(fase):
 		return
+
 	if is_instance_valid(_fase) and _fase == fase:
 		return
+
 	_fase = fase
 	fase_pronta = false
 	_chaves_pendentes.clear()
+
 	for chave in get_tree().get_nodes_in_group(&"chaves_reais"):
-		if not fase.is_ancestor_of(chave) or not chave.has_signal(&"coletada"):
+		if not fase.is_ancestor_of(chave):
 			continue
+
+		if not chave.has_signal(&"coletada"):
+			continue
+
 		var identificador := chave.get_instance_id()
 		_chaves_pendentes[identificador] = true
-		chave.connect(&"coletada", _ao_coletar_chave.bind(identificador), CONNECT_ONE_SHOT)
+
+		chave.connect(
+			&"coletada",
+			_ao_coletar_chave.bind(identificador),
+			CONNECT_ONE_SHOT
+		)
+
 	chaves_totais = _chaves_pendentes.size()
 	chaves_restantes = chaves_totais
-	tempo_decorrido = 0.0
-	_ultimo_segundo = 0
+
+	# Preserva o tempo entre fases e tentativas.
+	_ultimo_segundo = int(tempo_decorrido)
 	_reinicio_pendente = false
 	fase_pronta = true
 	_em_andamento = true
+
 	dados_alterados.emit()
-	tempo_alterado.emit(0)
+	tempo_alterado.emit(_ultimo_segundo)
 
 
 func pode_sair() -> bool:
@@ -76,14 +112,19 @@ func concluir_fase() -> void:
 func reiniciar_fase() -> Error:
 	if _reinicio_pendente:
 		return ERR_BUSY
+
 	_reinicio_pendente = true
+
 	var erro := get_tree().reload_current_scene()
+
 	if erro != OK:
 		_reinicio_pendente = false
 		return erro
+
 	tentativas += 1
 	_em_andamento = false
 	fase_pronta = false
+
 	dados_alterados.emit()
 	return OK
 
@@ -91,6 +132,8 @@ func reiniciar_fase() -> Error:
 func _ao_coletar_chave(identificador: int) -> void:
 	if not _chaves_pendentes.has(identificador):
 		return
+
 	_chaves_pendentes.erase(identificador)
 	chaves_restantes = _chaves_pendentes.size()
+
 	dados_alterados.emit()
