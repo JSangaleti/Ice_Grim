@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Ice Grim"
-run/main_scene="uid://sb0llbartt5y"
+run/main_scene="res://scenes/ui/vinheta.tscn"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 config/icon="uid://cwgxswutgabgy"
 
