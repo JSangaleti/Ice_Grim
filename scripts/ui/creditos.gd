@@ -11,6 +11,9 @@ Maria Vitória P. de S. Sangaleti
 MÚSICA
 Juliano R. Sangaleti
 
+Trabalho da disciplina de Desenvolvimento de Jogos, Universidade Tecnológica Federal do Paraná — Campus Campo Mourão.
+Professor: Marcos Silvano Almeida.
+
 ENGINE
 Godot Engine"""
 
